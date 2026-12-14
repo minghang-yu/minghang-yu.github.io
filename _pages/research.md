@@ -6,6 +6,37 @@ redirect_from:
   - /research
 ---
 
+Publications / 期刊论文
+---
+_Land use and urban planning / 土地利用与城市规划_
+
+<ul>
+  <li>
+    Gao, Q., Lee, K. O., <strong>Yu, M.</strong>, and Zhang, S. (forthcoming).
+    Linking Neighborhoods to Transit: Climate-Adaptive Mobility Through Sheltered Walkways.
+    <em>npj Sustainable Mobility and Transport</em>.
+    DOI: 10.1038/s44333-026-00140-1
+    <span class="paper-links">
+      <button type="button" class="abstract-link" onclick="document.getElementById('abstract-sheltered-walkways').toggleAttribute('hidden')">[Abstract]</button>
+      <span>|</span>
+      <a class="abstract-link" href="https://github.com/minghang-yu/W2R-Singapore" target="_blank" rel="noopener noreferrer">[Code]</a>
+      <span>|</span>
+      <button type="button" class="abstract-link" onclick="document.getElementById('conference-sheltered-walkways').toggleAttribute('hidden')">[presented conferences]</button>
+    </span>
+
+    <div id="abstract-sheltered-walkways" class="abstract-content" hidden>
+      We study Singapore's Walk-to-Ride (W2R) Programme, which expanded sheltered pedestrian connections around transit hubs. Combining the 2008, 2012, and 2016 Household Interview Travel Surveys with the later-observed sheltered-walkway network, we estimate a spatial difference-in-differences model of travel-mode choice. Sheltered-walkway connectivity is associated with a 9.3-percentage-point increase in first-mile walking and an 8.6-percentage-point decline in bus access among trips involving access to a transit hub, together with a 3.0-percentage-point increase in recorded walking as the main mode. Main-mode rail use shows no detectable change, indicating that the strongest response occurs at the first-mile access margin rather than in main travel-mode choice. Treatment is defined using the later-observed sheltered-walkway network footprint, and the estimates are interpreted as intention-to-treat effects; additional checks provide no evidence of treatment-induced selection into the transit-hub-conditioned sample. Pre-pandemic farecard data provide complementary descriptive evidence on short-distance, hub-associated bus flows. Passive weather protection can therefore shift how travelers reach high-capacity transit, although the relevance of this margin depends on local travel patterns and climatic exposure.
+    </div>
+    <div id="conference-sheltered-walkways" class="abstract-content" hidden>
+      <ul>
+        <li>The 6th World Planning School Conference, 2026, Helsinki, Finland <em>(scheduled)</em></li>
+        <li>Association of Collegiate Schools of Planning (ACSP) 65th Annual Conference, 2025, Minneapolis, MN, USA</li>
+        <li>The Urban China Research Network (UCRN) 2025 Annual Conference, Sichuan University, Chengdu, Sichuan, China </li>
+      </ul>
+    </div>
+  </li>
+</ul>
+
 Working Papers / 工作论文
 ---
 _Built environment and mental well-being / 建成环境与居民心理健康_ 
@@ -35,34 +66,6 @@ _Built environment and mental well-being / 建成环境与居民心理健康_
 </ul>
 
 _Land use and urban planning / 土地利用与城市规划_
-
-<ul>
-  <li>
-    "Linking neighborhoods to transit: Climate-adaptive mobility through sheltered walkways." (with Qiuxia Gao, Kwan Ok Lee, and Shuting Zhang)
-    <br>
-    <em><strong>npj Sustainable Mobility and Transport</strong></em> (accepted).
-    <br>
-    <span class="paper-links">
-      <button type="button" class="abstract-link" onclick="document.getElementById('abstract-sheltered-walkways').toggleAttribute('hidden')">[Abstract]</button>
-      <span>|</span>
-      <a class="abstract-link" href="https://github.com/minghang-yu/W2R-Singapore" target="_blank" rel="noopener noreferrer">[Code]</a>
-      <span>| <em>Slides and manuscript are available upon request</em></span>
-      <span>|</span>
-      <button type="button" class="abstract-link" onclick="document.getElementById('conference-sheltered-walkways').toggleAttribute('hidden')">[presented conferences]</button>
-    </span>
-
-    <div id="abstract-sheltered-walkways" class="abstract-content" hidden>
-      We study Singapore's Walk-to-Ride (W2R) Programme, which expanded sheltered pedestrian connections around transit hubs. Combining the 2008, 2012, and 2016 Household Interview Travel Surveys with the later-observed sheltered-walkway network, we estimate a spatial difference-in-differences model of travel-mode choice. Sheltered-walkway connectivity is associated with a 9.3-percentage-point increase in first-mile walking and an 8.6-percentage-point decline in bus access among trips involving access to a transit hub, together with a 3.0-percentage-point increase in recorded walking as the main mode. Main-mode rail use shows no detectable change, indicating that the strongest response occurs at the first-mile access margin rather than in main travel-mode choice. Treatment is defined using the later-observed sheltered-walkway network footprint, and the estimates are interpreted as intention-to-treat effects; additional checks provide no evidence of treatment-induced selection into the transit-hub-conditioned sample. Pre-pandemic farecard data provide complementary descriptive evidence on short-distance, hub-associated bus flows. Passive weather protection can therefore shift how travelers reach high-capacity transit, although the relevance of this margin depends on local travel patterns and climatic exposure.
-    </div>
-    <div id="conference-sheltered-walkways" class="abstract-content" hidden>
-      <ul>
-        <li>The 6th World Planning School Conference, 2026, Helsinki, Finland <em>(scheduled)</em></li>
-        <li>Association of Collegiate Schools of Planning (ACSP) 65th Annual Conference, 2025, Minneapolis, MN, USA</li>
-        <li>The Urban China Research Network (UCRN) 2025 Annual Conference, Sichuan University, Chengdu, Sichuan, China </li>
-      </ul>
-    </div>
-  </li>
-</ul>
 
 <ul>
   <li>
